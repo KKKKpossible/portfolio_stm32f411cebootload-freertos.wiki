@@ -6,4 +6,4 @@
 5) free rtos example include하여 자료조사 중
 6) https://www.youtube.com/watch?v=muOL9SH0p9g&list=PLfIJKC1ud8gj1t2y36sabPT4YcKzmN_5D 에서 자료조사중..
 7) Task define, task handler에 create된 task 리턴하여 led blink 동작확인
-8) USB READ WRITE RAM 동작 확인(https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM참고)
+8) USB READ WRITE RAM 동작 확인(https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM 참고하였음)
