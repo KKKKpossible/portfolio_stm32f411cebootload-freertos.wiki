@@ -3,7 +3,11 @@ f411ce 블랙필을 사용하여 boot loader를 작성하려 합니다.
 
 free rtos 기반으로 작성할 예정입니다.
 
-# 2. 프로그램 구조
+# 2. 프로그램 구현을 위해 부족한 사항
+1) Free rtos 운용, 구현 능력
+2) boot loader 구현 능력
+
+# 3. 프로그램 구조
 1) ap, bsp, common, hw, lib의 구성으로 되어 있다.
 2) ap에는 직접적으로 동작하는 펌웨어 코드가 작성된다
 3) bsp에는 startup, lds, it, f411.h파일이 위치한다.
