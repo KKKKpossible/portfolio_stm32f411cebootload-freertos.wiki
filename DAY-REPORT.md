@@ -3,3 +3,4 @@
 2) project folder src 폴더로 생성후 nested folder exclude를 해제해야 ide에서 인식하는것 확인
 3) free rtos사용하기위해 systick을 tim3으로 변경
 4) main clk을 100MHz에서 96MHz로 변경하여 48MHz usb에 전달할 수 있도록함
+5) free rtos example include하여 공부
