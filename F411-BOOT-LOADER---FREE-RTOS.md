@@ -1,7 +1,8 @@
 # 1. 목적
-f411ce 블랙필을 사용하여 boot loader를 작성하려 합니다.
-
-free rtos 기반으로 작성할 예정입니다.
+1) f411ce 블랙필을 사용하여 boot loader를 작성하려 합니다.
+2) free rtos 기반으로 작성할 예정입니다.
+3) USB device storage를 사용하여 usb연결후 부트파일 window 파일 탐색기로 READ WRITE
+4) USART TX RX를 사용하여 부트파일 READ, WRITE
 
 # 2. 프로그램 구현을 위해 부족한 사항
 1) Free rtos 운용, 구현 능력
@@ -14,7 +15,6 @@ free rtos 기반으로 작성할 예정입니다.
 4) common에는 ap에서 사용되는 define과 디바이스.h 파일들이 위치한다
 5) hw에는 hw.h, hw.c, hw_def.h, 디바이스.c 파일들이 위치한다.
 6) lib는 cubemx code genereated된 파일들이 위치한다.
-
 (cubeide 환경에서 generated된 파일 그대로 사용, hedaer include를 main.h에서 hw_def.h로 변경하여 예정)
 
 # 4. Documnet, link
