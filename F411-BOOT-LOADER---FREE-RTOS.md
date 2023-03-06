@@ -3,7 +3,7 @@
 2) free rtos 기반으로 작성할 예정입니다.
 3) USB device storage를 사용하여 usb연결후 부트파일 window 파일 탐색기로 READ WRITE
 4) USART TX RX를 사용하여 부트파일 READ, WRITE
-5) SPI, I2C를 통해 external flash READ, WRITE
+5) SPI, I2C를 통해 external flash, EEPROM READ, WRITE
 
 # 2. 프로그램 구현을 위해 부족한 사항
 1) Free rtos 운용, 구현 능력
