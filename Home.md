@@ -4,4 +4,9 @@
 f411ce 블랙필을 사용하여 boot loader를 작성하려 합니다.
 
 # 2. 프로그램 구조
-## 1) ㅁㅁ
+1) ap, bsp, common, hw, lib의 구성으로 되어 있다.
+2) ap에는 직접적으로 동작하는 펌웨어 코드가 작성된다
+3) bsp에는 startup, lds, it, f411.h파일이 위치한다.
+4) common에는 ap에서 사용되는 define과 디바이스.h 파일들이 위치한다
+5) hw에는 hw.h, hw.c, hw_def.h, 디바이스.c 파일들이 위치한다.
+6) lib는 cubemx code genereated된 파일들이 위치한다.
