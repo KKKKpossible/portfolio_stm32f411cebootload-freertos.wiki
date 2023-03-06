@@ -14,6 +14,7 @@ free rtos 기반으로 작성할 예정입니다.
 4) common에는 ap에서 사용되는 define과 디바이스.h 파일들이 위치한다
 5) hw에는 hw.h, hw.c, hw_def.h, 디바이스.c 파일들이 위치한다.
 6) lib는 cubemx code genereated된 파일들이 위치한다.
+
 (cubeide 환경에서 generated된 파일 그대로 사용, hedaer include를 main.h에서 hw_def.h로 변경하여 예정)
 
 # 4. Documnet, link
