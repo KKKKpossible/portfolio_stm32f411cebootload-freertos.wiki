@@ -1,5 +1,3 @@
-# F411 BOOT LOADER + FREE RTOS
-
 # 1. 목적
 f411ce 블랙필을 사용하여 boot loader를 작성하려 합니다.
 
