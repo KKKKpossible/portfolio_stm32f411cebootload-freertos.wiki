@@ -1,4 +1,4 @@
-# DAY 0
+# DAY 0 23.03.06
 1) init project
 2) project folder src 폴더로 생성후 nested folder exclude를 해제해야 ide에서 인식하는것 확인
 3) free rtos사용하기위해 systick을 tim3으로 변경
