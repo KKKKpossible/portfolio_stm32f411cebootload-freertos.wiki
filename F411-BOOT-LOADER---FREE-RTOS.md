@@ -8,12 +8,13 @@ free rtos 기반으로 작성할 예정입니다.
 2) boot loader 구현 능력
 
 # 3. 프로그램 구조
-1) ap, bsp, common, hw, lib의 구성으로 되어 있다.
+1) ap folder, bsp folder, common folder, hw folder, lib의 구성으로 되어 있다.
 2) ap에는 직접적으로 동작하는 펌웨어 코드가 작성된다
 3) bsp에는 startup, lds, it, f411.h파일이 위치한다.
 4) common에는 ap에서 사용되는 define과 디바이스.h 파일들이 위치한다
 5) hw에는 hw.h, hw.c, hw_def.h, 디바이스.c 파일들이 위치한다.
 6) lib는 cubemx code genereated된 파일들이 위치한다.
+(cubeide 환경에서 generated된 파일 그대로 사용, hedaer include를 main.h에서 hw_def.h로 변경하여 예정)
 
 # 4. Documnet, link
 1) black pill schematic
