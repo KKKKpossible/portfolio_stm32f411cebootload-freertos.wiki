@@ -5,3 +5,4 @@
 4) main clk을 100MHz에서 96MHz로 변경하여 48MHz usb에 전달할 수 있도록함
 5) free rtos example include하여 자료조사 중
 6) https://www.youtube.com/watch?v=muOL9SH0p9g&list=PLfIJKC1ud8gj1t2y36sabPT4YcKzmN_5D 에서 자료조사중..
+7) Task define, task handler에 create된 task 리턴하여 led blink 동작확인
