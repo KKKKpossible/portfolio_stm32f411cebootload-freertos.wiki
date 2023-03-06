@@ -14,3 +14,7 @@ free rtos 기반으로 작성할 예정입니다.
 4) common에는 ap에서 사용되는 define과 디바이스.h 파일들이 위치한다
 5) hw에는 hw.h, hw.c, hw_def.h, 디바이스.c 파일들이 위치한다.
 6) lib는 cubemx code genereated된 파일들이 위치한다.
+
+# 4. Documnet, link
+1) black pill schematic
+![image](https://user-images.githubusercontent.com/48020698/223012134-c16a5d77-271f-40be-8957-d69910449f34.png)
