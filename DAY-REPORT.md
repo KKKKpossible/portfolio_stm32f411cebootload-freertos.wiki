@@ -14,3 +14,8 @@
 1. my flash library 작성중 write는 간단히 구현 하였으나 erase에서 어려움 겪는중
 2. https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf 에서 f411ce의 섹터를 확인중
 3. Markup 줄바꿈을 하려면 스페이스바 2칸을 라인끝에 추가한다.
+4. flash 라이브러리를 이해하였다. 구현은 이러하다.  
+flash init 함수에서 페이지 또는 섹터의 start address정보와 크기를 입력한다. 이는 칩마다 다르다.  
+sector 또는 page데이터와 erase하려는 데이터의 address, legth를 계산하여  
+어떤 페이지부터 지울것인지 지울 페이지의 길이는 어떠한지를 기록할 struct를 만들어 erase ex함수에 리턴한다.  
+write함수는 특정 address에 write하면된다.
