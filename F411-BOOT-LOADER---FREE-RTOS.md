@@ -20,7 +20,7 @@
 6) lib는 cubemx code genereated된 파일들이 위치한다.  
 (cubeide 환경에서 generated된 파일 그대로 사용, hedaer include를 main.h에서 hw_def.h로 변경하여 예정)
 
-# 4. Documnet, link
+# 4. Ref documnet, link
 1) black pill schematic  
 ![image](https://user-images.githubusercontent.com/48020698/223012134-c16a5d77-271f-40be-8957-d69910449f34.png)
 2) USB storage ram, sdio  
