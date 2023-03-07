@@ -13,4 +13,4 @@
 # DAY 1 [23.03.07]
 1. my flash library 작성중 write는 간단히 구현 하였으나 erase에서 어려움 겪는중
 2. https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf 에서 f411ce의 섹터를 확인중
-3. 
+3. Markup 줄바꿈을 하려면 스페이스바 2칸을 라인끝에 추가한다.
