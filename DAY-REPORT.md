@@ -21,3 +21,5 @@ sector 또는 page데이터와 erase하려는 데이터의 address, legth를 계
 write함수는 특정 address에 write하면된다.
 5. flash bank 길이를 알아냄 1개이다. 칩 벤더에따라서 bank길이가 달라진다. bank에 위치하는 flash address도 달라질것으로 보인다.
 6. flash.c를 ap_flash.c로 변경하였고 search sector 함수를 변경중에 있음.
+7. freeRtos동작중에 debug연결이 안되는 문제가 있다. debug reset option을 none으로 할 시 동작한다.  
+![image](https://user-images.githubusercontent.com/48020698/223339053-e35ffb91-2886-4f49-8fa7-ea6c67ee4f1e.png)
