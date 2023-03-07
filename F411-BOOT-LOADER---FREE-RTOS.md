@@ -25,5 +25,5 @@
 ![image](https://user-images.githubusercontent.com/48020698/223012134-c16a5d77-271f-40be-8957-d69910449f34.png)
 2) USB storage ram, sdio
 https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM
-3) F411 Memory sector
+3) F411 Memory sector  
 ![image](https://user-images.githubusercontent.com/48020698/223292221-8951125b-5bf7-46ca-9824-1f225ee9b9e5.png)
