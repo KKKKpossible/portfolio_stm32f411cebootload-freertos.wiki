@@ -27,3 +27,6 @@
 https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM
 3) F411 Memory sector  
 ![image](https://user-images.githubusercontent.com/48020698/223292221-8951125b-5bf7-46ca-9824-1f225ee9b9e5.png)
+4) F411 BANK NUMBER  
+![image](https://user-images.githubusercontent.com/48020698/223324180-e8effb56-bace-45ff-860b-6e3746e3801b.png)
+
