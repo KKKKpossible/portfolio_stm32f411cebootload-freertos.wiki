@@ -19,3 +19,4 @@ flash init 함수에서 페이지 또는 섹터의 start address정보와 크기
 sector 또는 page데이터와 erase하려는 데이터의 address, legth를 계산하여  
 어떤 페이지부터 지울것인지 지울 페이지의 길이는 어떠한지를 기록할 struct를 만들어 erase ex함수에 리턴한다.  
 write함수는 특정 address에 write하면된다.
+5. flash bank 길이를 알아냄 1개이다. 칩 벤더에따라서 bank길이가 달라진다. bank에 위치하는 flash address도 달라질것으로 보인다.
