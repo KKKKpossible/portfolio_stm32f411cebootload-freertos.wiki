@@ -8,3 +8,6 @@
 7) Task define, task handler에 create된 task 리턴하여 led blink 동작확인
 8) USB READ WRITE RAM 동작 확인(https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM 참고하였음)
 9) 접속하는 window 환경이 달라지면 lds 파일 include path가 변경되어 빌드가 되지 않는 현상이 있음
+
+
+# DAY 1 [23.03.07]
