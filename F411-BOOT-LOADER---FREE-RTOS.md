@@ -11,7 +11,7 @@
 3) flash memory 라이브러리 작성 능력[DONE]
 4) usb mass storage with sdio, spi, i2c 저장장치 솔루션 작성능력
 
-# 3. 프로그램 구조
+# 3. 프로그램 구조 설명
 1) ap folder, bsp folder, common folder, hw folder, lib의 구성으로 되어 있다.
 2) ap에는 직접적으로 동작하는 펌웨어 코드가 작성된다
 3) bsp에는 startup, lds, it, f411.h파일이 위치한다.
