@@ -39,4 +39,5 @@ VECT_TAB_OFFSET에 펌웨어 시작 주소가 변경된만큼 오프셋을 선�
 11. arm how to make boot loader를 참고해서 구현을 해주셨다고함.
 12. fw를 다운로드하는 pc프로그램에서도 fw jump후에 통신 포트를 끊어줘야하는 필요성이 있다.
 13. 점프된 프로그램을 디버깅하려면 부트로더 디버깅옵션에서 점프될 프로그램을 심볼만 로드되도록 체크해서 add해준다.
-14. 
+14. Start address가 변경된 펌웨어는 디버그가 끝나면 동작하지 않음 0x8000000으로 이동해서 그런것일까
+15. download program 작성중 binary reader 사용중
