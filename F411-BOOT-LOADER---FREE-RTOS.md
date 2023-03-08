@@ -7,7 +7,7 @@
 
 # 2. 프로그램 구현을 위해 부족한 사항
 1) Free rtos 운용, 구현 능력
-2) boot loader 구현 능력
+2) boot loader 구현 능력[DONE]
 3) flash memory 라이브러리 작성 능력[DONE]
 4) usb mass storage with sdio, spi, i2c 저장장치 솔루션 작성능력
 
