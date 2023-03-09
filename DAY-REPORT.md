@@ -41,8 +41,9 @@ VECT_TAB_OFFSET에 펌웨어 시작 주소가 변경된만큼 오프셋을 선�
 13. 점프된 프로그램을 디버깅하려면 부트로더 디버깅옵션에서 점프될 프로그램을 심볼만 로드되도록 체크해서 add해준다.
 14. Start address가 변경된 펌웨어는 디버그가 끝나면 동작하지 않음 0x8000000으로 이동해서 그런것일까
 15. download program 작성중 binary reader 사용중
+
 # DAY 3 [23.03.09]
 1. BINARY FILE WRITE는 어려움없을것으로 보인다.
 2. HEX 파일일 경우와 ELF파일일 경우.. 파일 프로토콜이 따로 있는것으로 보임  
 https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
-3. 
+3. parser, 통신 프로토콜 작성중
