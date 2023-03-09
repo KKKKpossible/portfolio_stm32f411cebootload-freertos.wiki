@@ -32,7 +32,7 @@ https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeA
 5) uncommit user vect table address  
 ![image](https://user-images.githubusercontent.com/48020698/223637804-13a41273-7354-4e8c-ba93-54d12a115963.png)
 
-5. 통신 프로토콜 ('*'-> '*' + 2)
+# 5. 통신 프로토콜 ('*'-> '*' + 2)
 1) [BIT 0]: SPECIAL_CHAR               -> '*'
 2) [BIT 1]: START_CHAR                 -> 0
 3) [BIT 2]: CMD                        -> 0xXX
