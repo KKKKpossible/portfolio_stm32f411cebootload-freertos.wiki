@@ -31,3 +31,15 @@ https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeA
 ![image](https://user-images.githubusercontent.com/48020698/223324180-e8effb56-bace-45ff-860b-6e3746e3801b.png)
 5) uncommit user vect table address  
 ![image](https://user-images.githubusercontent.com/48020698/223637804-13a41273-7354-4e8c-ba93-54d12a115963.png)
+
+5. 통신 프로토콜 ('*'-> '*' + 2)
+1) [BIT 0]: SPECIAL_CHAR               -> '*'
+2) [BIT 1]: START_CHAR                 -> 0
+3) [BIT 2]: CMD                        -> 0xXX
+4) [BIT 3]: DATA_LENGTH_MSB            -> 0xXX
+5) [BIT 4]: DATA_LENGTH_LSB            -> 0xXX
+6) [BIT 5] ~ [BIT DATA_LENGTH + 5]:    -> DATA
+7) [BIT DATA_LENGTH + 6]:              -> CHECKSUM  
+Do XOR on cmd, data_length_msb, lsb, data
+8) [BIT DATA_LENGTH + 7]: SPECIAL_CHAR -> '*'
+9) [BIT DATA_LENGTH + 8]: STOP_CHAR    -> 1
