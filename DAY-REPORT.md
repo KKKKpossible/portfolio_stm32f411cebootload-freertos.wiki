@@ -47,3 +47,5 @@ VECT_TAB_OFFSET에 펌웨어 시작 주소가 변경된만큼 오프셋을 선�
 2. HEX 파일일 경우와 ELF파일일 경우.. 파일 프로토콜이 따로 있는것으로 보임  
 https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
 3. parser, 통신 프로토콜 작성중
+4. window gui 프로그램 작성중
+5. usb cdc와 commbuff, parser 연결 및 구현
