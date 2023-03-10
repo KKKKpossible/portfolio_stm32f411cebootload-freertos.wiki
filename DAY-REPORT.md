@@ -50,6 +50,6 @@ https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
 4. window gui 프로그램 작성중
 5. usb cdc와 commbuff, parser 연결 및 구현
 
-# DAY 3 [23.03.10]
+# DAY 4 [23.03.10]
 1. Window form transfer 작업 프로토타입 완성
 2. 펌웨어 comm 파일, parser파일, system state파일 작성완료
