@@ -53,3 +53,7 @@ https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
 # DAY 4 [23.03.10]
 1. Window form transfer 작업 프로토타입 완성
 2. 펌웨어 comm 파일, parser파일, system state파일 작성완료
+
+# DAY 5 [23.03.13]
+1. PC monitoring 프로그램 special char 처리
+2. Firmware rx special char 처리
