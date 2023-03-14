@@ -1,28 +1,22 @@
-# DAY 0 [23.03.06]
-1) init project
-2) project folder src 폴더로 생성후 nested folder exclude를 해제해야 ide에서 인식하는것 확인
-3) free rtos사용하기위해 systick을 tim3으로 변경
-4) main clk을 100MHz에서 96MHz로 변경하여 48MHz usb에 전달할 수 있도록함
-5) free rtos example include하여 자료조사 중
-6) https://www.youtube.com/watch?v=muOL9SH0p9g&list=PLfIJKC1ud8gj1t2y36sabPT4YcKzmN_5D 에서 자료조사중..
-7) Task define, task handler에 create된 task 리턴하여 led blink 동작확인  
-8) USB READ WRITE RAM 동작 확인(https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM 참고하였음)
-9) 접속하는 window 환경이 달라지면 lds 파일 include path가 변경되어 빌드가 되지 않는 현상이 있음
+# DAY 6 [23.03.14]
+1. PC monitor serial port close 버튼 추가, rx code 추가
+2. firmware serial cmd act transmit 코드 추가
 
+# DAY 5 [23.03.13]
+1. PC monitoring 프로그램 special char 처리
+2. Firmware rx special char 처리
 
-# DAY 1 [23.03.07]
-1. my flash library 작성중 write는 간단히 구현 하였으나 erase에서 어려움 겪는중
-2. https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf 에서 f411ce의 섹터를 확인중
-3. Markup 줄바꿈을 하려면 스페이스바 2칸을 라인끝에 추가한다.
-4. flash 라이브러리를 이해하였다. 구현은 이러하다.  
-flash init 함수에서 페이지 또는 섹터의 start address정보와 크기를 입력한다. 이는 칩마다 다르다.  
-sector 또는 page데이터와 erase하려는 데이터의 address, legth를 계산하여  
-어떤 페이지부터 지울것인지 지울 페이지의 길이는 어떠한지를 기록할 struct를 만들어 erase ex함수에 리턴한다.  
-write함수는 특정 address에 write하면된다.
-5. flash bank 길이를 알아냄 1개이다. 칩 벤더에따라서 bank길이가 달라진다. bank에 위치하는 flash address도 달라질것으로 보인다.
-6. flash.c를 ap_flash.c로 변경하였고 search sector 함수를 변경중에 있음.
-7. freeRtos동작중에 debug연결이 안되는 문제가 있다. debug reset option을 none으로 할 시 동작한다.  
-![image](https://user-images.githubusercontent.com/48020698/223339053-e35ffb91-2886-4f49-8fa7-ea6c67ee4f1e.png)
+# DAY 4 [23.03.10]
+1. Window form transfer 작업 프로토타입 완성
+2. 펌웨어 comm 파일, parser파일, system state파일 작성완료
+
+# DAY 3 [23.03.09]
+1. BINARY FILE WRITE는 어려움없을것으로 보인다.
+2. HEX 파일일 경우와 ELF파일일 경우.. 파일 프로토콜이 따로 있는것으로 보임  
+https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
+3. parser, 통신 프로토콜 작성중
+4. window gui 프로그램 작성중
+5. usb cdc와 commbuff, parser 연결 및 구현
 
 # DAY 2 [23.03.08]
 1. https://www.youtube.com/watch?v=13R6SNkbdEA 에서 부트로더 생성 자료얻는중
@@ -42,22 +36,27 @@ VECT_TAB_OFFSET에 펌웨어 시작 주소가 변경된만큼 오프셋을 선�
 14. Start address가 변경된 펌웨어는 디버그가 끝나면 동작하지 않음 0x8000000으로 이동해서 그런것일까
 15. download program 작성중 binary reader 사용중
 
-# DAY 3 [23.03.09]
-1. BINARY FILE WRITE는 어려움없을것으로 보인다.
-2. HEX 파일일 경우와 ELF파일일 경우.. 파일 프로토콜이 따로 있는것으로 보임  
-https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
-3. parser, 통신 프로토콜 작성중
-4. window gui 프로그램 작성중
-5. usb cdc와 commbuff, parser 연결 및 구현
+# DAY 1 [23.03.07]
+1. my flash library 작성중 write는 간단히 구현 하였으나 erase에서 어려움 겪는중
+2. https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf 에서 f411ce의 섹터를 확인중
+3. Markup 줄바꿈을 하려면 스페이스바 2칸을 라인끝에 추가한다.
+4. flash 라이브러리를 이해하였다. 구현은 이러하다.  
+flash init 함수에서 페이지 또는 섹터의 start address정보와 크기를 입력한다. 이는 칩마다 다르다.  
+sector 또는 page데이터와 erase하려는 데이터의 address, legth를 계산하여  
+어떤 페이지부터 지울것인지 지울 페이지의 길이는 어떠한지를 기록할 struct를 만들어 erase ex함수에 리턴한다.  
+write함수는 특정 address에 write하면된다.
+5. flash bank 길이를 알아냄 1개이다. 칩 벤더에따라서 bank길이가 달라진다. bank에 위치하는 flash address도 달라질것으로 보인다.
+6. flash.c를 ap_flash.c로 변경하였고 search sector 함수를 변경중에 있음.
+7. freeRtos동작중에 debug연결이 안되는 문제가 있다. debug reset option을 none으로 할 시 동작한다.  
+![image](https://user-images.githubusercontent.com/48020698/223339053-e35ffb91-2886-4f49-8fa7-ea6c67ee4f1e.png)
 
-# DAY 4 [23.03.10]
-1. Window form transfer 작업 프로토타입 완성
-2. 펌웨어 comm 파일, parser파일, system state파일 작성완료
-
-# DAY 5 [23.03.13]
-1. PC monitoring 프로그램 special char 처리
-2. Firmware rx special char 처리
-
-# DAY 6 [23.03.14]
-1. PC monitor serial port close 버튼 추가, rx code 추가
-2. firmware serial cmd act transmit 코드 추가
+# DAY 0 [23.03.06]
+1) init project
+2) project folder src 폴더로 생성후 nested folder exclude를 해제해야 ide에서 인식하는것 확인
+3) free rtos사용하기위해 systick을 tim3으로 변경
+4) main clk을 100MHz에서 96MHz로 변경하여 48MHz usb에 전달할 수 있도록함
+5) free rtos example include하여 자료조사 중
+6) https://www.youtube.com/watch?v=muOL9SH0p9g&list=PLfIJKC1ud8gj1t2y36sabPT4YcKzmN_5D 에서 자료조사중..
+7) Task define, task handler에 create된 task 리턴하여 led blink 동작확인  
+8) USB READ WRITE RAM 동작 확인(https://www.youtube.com/watch?v=Us_sTdGGcOQ&list=PLfIJKC1ud8gjRFhmPHEKuJlR6aDKeAFhM 참고하였음)
+9) 접속하는 window 환경이 달라지면 lds 파일 include path가 변경되어 빌드가 되지 않는 현상이 있음
