@@ -1,6 +1,7 @@
 # DAY 6 [23.03.14]
 1. PC monitor serial port close 버튼 추가, rx code 추가
 2. firmware serial cmd act transmit 코드 추가
+3. checksum calculate 구현중 file write 부분에서 문제 발생 해결중
 
 # DAY 5 [23.03.13]
 1. PC monitoring 프로그램 special char 처리
