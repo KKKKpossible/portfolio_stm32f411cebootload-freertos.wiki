@@ -57,3 +57,7 @@ https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_HEX
 # DAY 5 [23.03.13]
 1. PC monitoring 프로그램 special char 처리
 2. Firmware rx special char 처리
+
+# DAY 6 [23.03.14]
+1. PC monitor serial port close 버튼 추가, rx code 추가
+2. firmware serial cmd act transmit 코드 추가
