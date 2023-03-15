@@ -2,6 +2,8 @@
 1. file write 통신 확인완료
 2. file load size display 추가
 3. 통신프로토콜 변경 start_bit_0, start_bit_1, cmd, data_length, data..., checksum, stop_bit_0, stop_bit_1
+4. data length가 변경되어 checksum을 data 원본이 아니라 special char + 2를 포함한 checksum으로 수정
+5. usb trasmit callback loop 추가
 
 # DAY 6 [23.03.14]
 1. PC monitor serial port close 버튼 추가, rx code 추가
