@@ -2,7 +2,8 @@
 1. file write 통신 확인완료
 2. file load size display 추가
 3. 통신프로토콜 변경 start_bit_0, start_bit_1, cmd, data_length, data..., checksum, stop_bit_0, stop_bit_1
-4. data length가 변경되어 checksum을 data 원본이 아니라 special char + 2를 포함한 checksum으로 수정
+4. data 부분에서 special char이 발생할시 data length가 변경되며 이로 인해서 checksum 계산을 처음부터 다시해야하는 문제가 있다.  
+따라서 변경되는 시점까지 checksum을 재 계산하는 작업을 추가
 5. usb trasmit callback loop 추가
 
 # DAY 6 [23.03.14]
