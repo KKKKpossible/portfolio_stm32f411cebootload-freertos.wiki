@@ -8,6 +8,7 @@ dummy queue로 data length를 계산하고 이를 protocol에 write하였고
 origin queue로 data를 parse하여 transmit하였다.  
 정상동작 확인
 5. usb trasmit callback loop 추가
+6. done time cost message box 추가
 
 # DAY 6 [23.03.14]
 1. PC monitor serial port close 버튼 추가, rx code 추가
