@@ -3,7 +3,10 @@
 2. file load size display 추가
 3. 통신프로토콜 변경 start_bit_0, start_bit_1, cmd, data_length, data..., checksum, stop_bit_0, stop_bit_1
 4. data 부분에서 special char이 발생할시 data length가 변경되며 이로 인해서 checksum 계산을 처음부터 다시해야하는 문제가 있다.  
-따라서 변경되는 시점까지 checksum을 재 계산하는 작업을 추가
+이를 수정하기위해 file writer를 dummy queue와 origin queue로 각각 enqueue하였다.  
+dummy queue로 data length를 계산하고 이를 protocol에 write하였고  
+origin queue로 data를 parse하여 transmit하였다.  
+정상동작 확인
 5. usb trasmit callback loop 추가
 
 # DAY 6 [23.03.14]
