@@ -1,3 +1,7 @@
+# DAY 7 [23.03.15]
+1. file write 통신 확인완료
+2. file load size display 추가
+
 # DAY 6 [23.03.14]
 1. PC monitor serial port close 버튼 추가, rx code 추가
 2. firmware serial cmd act transmit 코드 추가
