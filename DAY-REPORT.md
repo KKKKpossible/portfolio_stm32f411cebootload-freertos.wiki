@@ -4,6 +4,8 @@
 2. TAG를 사용하기위해 Boot loader sector를 0 ~ 4에서 0 ~ 3으로 변경
 3. Firmware sector는 5 ~ 7을 사용
 4. firmware flash write, tag write구현
+5. push중에 ring buffer의 head, tail 역전현상이 있을 수 있다..  
+firmware에서 act리턴시에 tx를 진행할지 버퍼의 크기를 변경할지 고민중
 
 # DAY 7 [23.03.15]
 1. file write 통신 확인완료
