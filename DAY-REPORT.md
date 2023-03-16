@@ -3,6 +3,7 @@
 (64KB의 섹터를 사용중으로.. 추후에 EEPROM또는 external flash에 write예정)
 2. TAG를 사용하기위해 Boot loader sector를 0 ~ 4에서 0 ~ 3으로 변경
 3. Firmware sector는 5 ~ 7을 사용
+4. firmware flash write, tag write구현
 
 # DAY 7 [23.03.15]
 1. file write 통신 확인완료
