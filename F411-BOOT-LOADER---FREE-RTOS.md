@@ -42,5 +42,5 @@ Do XOR on cmd, data_length_msb, lsb, data
 8) [BIT DATA_LENGTH + 5]: SPECIAL_CHAR -> '*'
 9) [BIT DATA_LENGTH + 6]: STOP_CHAR    -> 1
 
-# 6. HEX file parsing 작업 진행중  
-https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=ansdbtls4067&logNo=221507253724 참고예정
+# 6. HEX file parsing  
+https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=ansdbtls4067&logNo=221507253724 참고
