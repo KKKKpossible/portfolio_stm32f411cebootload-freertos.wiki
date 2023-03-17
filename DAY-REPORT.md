@@ -1,3 +1,6 @@
+# DAY 9 [23.03.17]
+1. PC program hex file parsing 추가중
+
 # DAY 8 [23.03.16](prototype done)
 1. TAG 작성중 sector 4를 사용  
 (64KB의 섹터를 사용중으로.. 추후에 EEPROM또는 external flash에 write예정)
