@@ -1,3 +1,7 @@
+# DAY 10 [23.03.20]
+1. window form에서 wpf로 pc program framwork 변경 시도.  
+https://www.youtube.com/watch?v=KfY6DqWtcqs&list=PLxU-iZCqT52Cmj47aKB1T-SxI33YL7rYS&index=4 에서 공부중
+
 # DAY 9 [23.03.17]
 1. PC program hex file parsing 추가 완료
 2. pc program hex file에서 start address fetch하여 text box에 적용
