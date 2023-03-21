@@ -9,7 +9,8 @@
 1) Free rtos 운용, 구현 능력
 2) boot loader 구현 능력[DONE]
 3) flash memory 라이브러리 작성 능력[DONE]
-4) usb mass storage with sdio, spi, i2c 저장장치 솔루션 작성능력
+4) usb mass storage with sdio, spi, i2c 저장장치 솔루션 작성능력  
+5) wpf 프로그램 구현능력
 
 # 3. 프로그램 구조 설명
 1) ap folder, bsp folder, common folder, hw folder, lib의 구성으로 되어 있다.
